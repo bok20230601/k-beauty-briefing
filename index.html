@@ -379,7 +379,8 @@
       document.getElementById('resetFilterBtn').addEventListener('click', () => { state.typeFilter = 'all'; state.categoryFilter = '전체 분야'; render(); });
       document.getElementById('copyBlogBtn').addEventListener('click', () => {
         const r = currentReport(); const body = formatReport(r);
-      copyText(`${body}\n\n${r.hashtags}`, `복사 완료! (본문 ${body.length}자 + 해시태그)`);
+        copyText(`${body}\n\n${r.hashtags}`, `복사 완료! (본문 ${body.length}자 + 해시태그)`);
+      });
       const modal = document.getElementById('promptModal');
       document.getElementById('openPromptBtn').addEventListener('click', () => modal.classList.remove('hidden'));
       document.getElementById('closePromptBtn').addEventListener('click', () => modal.classList.add('hidden'));
