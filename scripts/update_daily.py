@@ -64,7 +64,7 @@ def collect_raw_sources() -> str:
 
 def call_gemini_api(prompt: str, api_key: str) -> dict[str, Any]:
     """외부 패키지 설치 없이 표준 라이브러리 urllib로 Gemini REST API를 호출합니다."""
-    model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+    model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
     endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
 
     payload = {
