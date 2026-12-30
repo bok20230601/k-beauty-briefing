@@ -3,9 +3,93 @@
     "title": "K-뷰티 데일리 브리핑",
     "schedule": "매일 오전 10:00 KST",
     "maxChars": 1000,
-    "lastUpdated": "2026-12-29T16:52:00+09:00"
+    "lastUpdated": "2026-12-30T16:34:45+09:00"
   },
   "reports": [
+    {
+      "id": "2026-12-30",
+      "shortDate": "12.30 (수)",
+      "fullDate": "2026-12-30 (수)",
+      "updateTime": "오전 10:00 KST",
+      "isSample": false,
+      "tagLabel": "최신",
+      "summary": "2026년 12월 말 K-뷰티 핵심 채용 공고 및 내일배움카드·무료 세미나 정보 안내",
+      "hashtags": "#K뷰티채용 #뷰티마케팅 #국민내일배움카드 #화장품R&D #미용국비지원",
+      "actionTip": "인기 뷰티 마케팅 및 국비지원 과정은 조기 마감될 수 있으니 지금 즉시 지원하세요.",
+      "jobs": [
+        {
+          "company": "아모레퍼시픽",
+          "title": "글로벌 뷰티 브랜드 마케팅 경력직 채용",
+          "category": "마케팅·MD",
+          "region": "서울 용산구",
+          "deadline": "~2027.01.10",
+          "sourceName": "사람인",
+          "url": "https://www.saramin.co.kr",
+          "note": "글로벌 디지털 마케팅 및 신제품 런칭 담당",
+          "id": "j-2026-12-30-1"
+        },
+        {
+          "company": "LG생활건강",
+          "title": "화장품 연구개발(R&D) 스킨케어 부문 신입/경력",
+          "category": "피부·에스테틱",
+          "region": "서울 강서구",
+          "deadline": "~2027.01.15",
+          "sourceName": "잡코리아",
+          "url": "https://www.jobkorea.co.kr",
+          "note": "기초화장품 제형 연구 및 효능 평가",
+          "id": "j-2026-12-30-2"
+        },
+        {
+          "company": "CJ올리브영",
+          "title": "H&B 스토어 메이크업 MD 전문 인력 채용",
+          "category": "마케팅·MD",
+          "region": "서울 중구",
+          "deadline": "상시채용",
+          "sourceName": "사람인",
+          "url": "https://www.saramin.co.kr",
+          "note": "색조 화장품 카테고리 기획 및 협력사 관리",
+          "id": "j-2026-12-30-3"
+        }
+      ],
+      "edu": [
+        {
+          "org": "서울미용직업전문학교",
+          "title": "국민내일배움카드 헤어디자이너 실무 양성 과정",
+          "category": "헤어·메이크업",
+          "fundingType": "국민내일배움카드",
+          "region": "서울 마포구",
+          "schedule": "01.15 개강 (09:00~13:00)",
+          "cost": "국비 지원 (자부담 최소화)",
+          "sourceName": "고용24",
+          "url": "https://www.work24.go.kr",
+          "id": "e-2026-12-30-1"
+        },
+        {
+          "org": "한국뷰티전문가협회",
+          "title": "피부미용 국가자격증 취득 및 에스테틱 실전 교육",
+          "category": "네일·자격증",
+          "fundingType": "국민내일배움카드",
+          "region": "서울 강남구",
+          "schedule": "01.20 개강 (14:00~18:00)",
+          "cost": "국비 지원 (훈련비 차등 지원)",
+          "sourceName": "고용24",
+          "url": "https://www.work24.go.kr",
+          "id": "e-2026-12-30-2"
+        },
+        {
+          "org": "대한화장품산업연구원",
+          "title": "2027년 글로벌 화장품 규제 대응 및 수출 전략 세미나",
+          "category": "규제·세미나",
+          "fundingType": "공공기관 무료",
+          "region": "온라인",
+          "schedule": "01.25 개강 (10:00~16:00)",
+          "cost": "무료",
+          "sourceName": "올코스",
+          "url": "https://allcos.biz",
+          "id": "e-2026-12-30-3"
+        }
+      ]
+    },
     {
       "id": "2026-12-29",
       "shortDate": "12.29 (화)",
