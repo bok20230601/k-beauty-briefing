@@ -3,9 +3,93 @@
     "title": "K-뷰티 데일리 브리핑",
     "schedule": "매일 오전 10:00 KST",
     "maxChars": 1000,
-    "lastUpdated": "2026-12-31T16:38:44+09:00"
+    "lastUpdated": "2027-01-01T16:50:28+09:00"
   },
   "reports": [
+    {
+      "id": "2027-01-01",
+      "shortDate": "01.01 (금)",
+      "fullDate": "2027-01-01 (금)",
+      "updateTime": "오전 10:00 KST",
+      "isSample": false,
+      "tagLabel": "최신",
+      "summary": "2027년 1월 1일 K-뷰티 최신 채용 공고와 국비지원·무료 세미나 정보 안내",
+      "hashtags": "#K뷰티채용 #화장품마케팅 #피부에스테틱 #내일배움카드 #올코스교육",
+      "actionTip": "인기 뷰티 마케팅 공고와 국비지원 과정은 조기 마감되므로 서두르세요!",
+      "jobs": [
+        {
+          "company": "(주)아모레퍼시픽",
+          "title": "글로벌 뷰티 브랜드 마케팅 경력직 채용",
+          "category": "마케팅·MD",
+          "region": "서울 용산구",
+          "deadline": "~2027.01.15",
+          "sourceName": "사람인",
+          "url": "https://www.saramin.co.kr",
+          "note": "글로벌 디지털 마케팅 경력 3년 이상 우대",
+          "id": "j-2027-01-01-1"
+        },
+        {
+          "company": "LG생활건강",
+          "title": "더마 화장품 상품기획(MD) 신입/경력 채용",
+          "category": "마케팅·MD",
+          "region": "서울 종로구",
+          "deadline": "~2027.01.20",
+          "sourceName": "잡코리아",
+          "url": "https://www.jobkorea.co.kr",
+          "note": "스킨케어 상품 기획 및 트렌드 분석 역량 필수",
+          "id": "j-2027-01-01-2"
+        },
+        {
+          "company": "준오헤어",
+          "title": "헤어 디자이너 스태프 및 인턴 채용",
+          "category": "헤어·메이크업",
+          "region": "서울 강남구",
+          "deadline": "상시채용",
+          "sourceName": "사람인",
+          "url": "https://www.saramin.co.kr",
+          "note": "체계적인 교육 프로그램 및 복리후생 제공",
+          "id": "j-2027-01-01-3"
+        }
+      ],
+      "edu": [
+        {
+          "org": "한국뷰티직업전문학교",
+          "title": "K-뷰티 헤어·메이크업 실무 마스터 과정",
+          "category": "헤어·메이크업",
+          "fundingType": "국민내일배움카드",
+          "region": "서울 마포구",
+          "schedule": "01.15 개강 (09:00-13:00)",
+          "cost": "자부담금 20%",
+          "sourceName": "고용24",
+          "url": "https://www.work24.go.kr",
+          "id": "e-2027-01-01-1"
+        },
+        {
+          "org": "서울에스테틱뷰티학원",
+          "title": "피부미용 국가자격증 취득 및 에스테틱 실무",
+          "category": "피부·에스테틱",
+          "fundingType": "국민내일배움카드",
+          "region": "서울 서초구",
+          "schedule": "01.18 개강 (14:00-18:00)",
+          "cost": "자부담금 15%",
+          "sourceName": "고용24",
+          "url": "https://www.work24.go.kr",
+          "id": "e-2027-01-01-2"
+        },
+        {
+          "org": "대한화장품산업연구원",
+          "title": "2027년 글로벌 화장품 규제 대응 무료 세미나",
+          "category": "규제·세미나",
+          "fundingType": "공공기관 무료",
+          "region": "온라인 (ALLCOS)",
+          "schedule": "01.25 개강 (10:00-16:00)",
+          "cost": "무료",
+          "sourceName": "올코스",
+          "url": "https://allcos.biz",
+          "id": "e-2027-01-01-3"
+        }
+      ]
+    },
     {
       "id": "2026-12-31",
       "shortDate": "12.31 (목)",
